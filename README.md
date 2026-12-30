@@ -42,4 +42,4 @@ Computer engineering student at Islamic Azad University, with work experience in
 
 [taranemhd7@gmail.com](mailto:taranemhd7@gmail.com) or Telegram [@trne_mhd](https://t.me/trne_mhd)
 
-<sub>The cards on this page are drawn with JavaScript: [cards.mjs](cards.mjs)</sub>
+<sub>The name and skills on this page are drawn with JavaScript: [cards.mjs](cards.mjs)</sub>
