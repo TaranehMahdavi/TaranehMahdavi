@@ -1,7 +1,5 @@
 # 👋 Hello, I'm Taraneh Mahdavi
 
-📄 **My resume:** [taranehmahdavi.github.io/TaranehMahdavi](https://taranehmahdavi.github.io/TaranehMahdavi/)
-
 🎓 Computer Engineering student  
 🤖 AI & Robotics enthusiast  
 
