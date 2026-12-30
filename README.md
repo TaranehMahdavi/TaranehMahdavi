@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-Computer engineering student at Islamic Azad University, with work experience in artificial intelligence and in network administration.
+Computer engineering student at Islamic Azad University, with work experience in artificial intelligence and in network administration. Currently learning Go.
 
 ## Experience
 
